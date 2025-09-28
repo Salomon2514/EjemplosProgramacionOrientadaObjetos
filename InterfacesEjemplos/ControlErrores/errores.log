@@ -1,0 +1,4 @@
+[2025-06-12 06:50:49] [WARNING] Usuario: juan.perez@example.com | Resultado: fallido | Intento de inicio de sesión con contraseña incorrecta
+[2025-06-12 06:50:49] [CRITICAL] Usuario: sistema | Resultado: fallido | No se pudo conectar a la base de datos
+[2025-06-12 06:50:53] [WARNING] Usuario: juan.perez@example.com | Resultado: fallido | Intento de inicio de sesión con contraseña incorrecta
+[2025-06-12 06:50:53] [CRITICAL] Usuario: sistema | Resultado: fallido | No se pudo conectar a la base de datos
